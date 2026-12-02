@@ -1,63 +1,74 @@
 # Mein Reiseheft
 
-Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**.
+Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/reiseheft/)
 
-## Start
+## Start unter Windows
 
-```sh
-git clone https://github.com/srh-gino-peduto/reiseheft.git
-cd reiseheft
-```
+1. Öffnen Sie **Visual Studio Code**. Drücken Sie **Strg + Umschalt + P** und wählen Sie **Git: Klonen** (englisch **Git: Clone**).
+2. Fügen Sie diese Adresse ein und drücken Sie die Eingabetaste: `https://github.com/srh-gino-peduto/reiseheft.git`
+3. Wählen Sie einen Speicherort, zum Beispiel **Dokumente**. VS Code legt dort den Ordner **reiseheft** an. Klicken Sie anschließend auf **Öffnen**.
+4. Öffnen Sie den Ordner **reiseheft** im Windows-Datei-Explorer. Doppelklicken Sie auf **index.html**. Die Reiseseite erscheint im Browser.
 
-Öffne den Ordner im Editor und `index.html` im Browser. Öffne mit F12 die Konsole. Dort steht beim Laden **Porto**. Nach jeder Änderung speichern und die Seite neu laden. Du brauchst keine Pakete und keinen Server.
+**Falls „Git: Klonen“ fehlt:** Öffnen Sie das [Repository auf GitHub](https://github.com/srh-gino-peduto/reiseheft). Wählen Sie **Code → Download ZIP**. Klicken Sie im Windows-Datei-Explorer mit der rechten Maustaste auf die ZIP-Datei und wählen Sie **Alle extrahieren**. Öffnen Sie in VS Code über **Datei → Ordner öffnen** den entpackten Ordner mit der Datei **index.html**. Doppelklicken Sie im Datei-Explorer auf diese Datei.
+
+**Erste Kontrolle:** Öffnen Sie im Browser mit **F12** die Entwicklertools und wählen Sie **Konsole**. Dort steht **Porto**. Bearbeiten Sie JavaScript in `app.js` und CSS in `style.css`. Speichern Sie Änderungen mit **Strg + S** und laden Sie die Seite im Browser mit **F5** neu.
 
 ## Etappe 1 · Wie lange bleiben wir?
 
-In `reise.js` steht Porto als Objektliteral. Ergänze die Eigenschaft `naechte` mit der Zahl 3. Schreibe eine Funktion `passtZurDauer(reiseziel, eingabe)`. Die Eingabe kommt später aus einem Formular und ist deshalb Text. Gib mit `return` zurück, ob die gewünschte Dauer genau zur Zahl im Objekt passt.
+In `app.js` steht Porto als Objektliteral. Ergänzen Sie die Eigenschaft `naechte` mit der Zahl 3. Schreiben Sie eine Funktion `passtZurDauer(reiseziel, eingabe)`. Die Eingabe kommt später aus einem Formular und ist deshalb Text. Geben Sie mit `return` zurück, ob die gewünschte Dauer genau zur Zahl im Objekt passt.
 
-**Probier es aus:** Rufe die Funktion für Porto mit `"3"` und mit `"30"` auf. Gib beide Rückgaben in der Konsole aus. Was passiert beim strikten Vergleich, wenn du die Eingabe nicht mit `Number` umwandelst?
+**Probe:** Testen Sie die Eingaben `"3"` und `"30"`. Sagen Sie die Rückgaben beim strikten Vergleich zuerst ohne, dann mit Umwandlung durch `Number` voraus. Prüfen Sie Ihre Vermutungen in der Konsole.
 
 <details>
 <summary>Etappe 2 · Ein wechselnder Reisetipp</summary>
 
-Schreibe eine Funktion, die aus einem Ziel den Satz „Porto liegt in Portugal.“ zusammensetzt und zurückgibt. Zeige die Rückgabe mit `textContent` im vorhandenen Absatz an. Suche den Absatz mit `getElementById`. Ändere zum Test Stadt und Land im Objekt.
+Schreiben Sie eine Funktion, die aus einem Ziel den Satz „Porto liegt in Portugal.“ zusammensetzt und zurückgibt. Suchen Sie den Absatz mit `getElementById` und zeigen Sie die Rückgabe mit `textContent` an. Ändern Sie zum Test Stadt und Land im Objekt.
 
-**Experiment:** Verschiebe die Einbindung von `reise.js` vom Seitenende in den `head`. Lade neu und lies die Meldung in der Konsole. Ergänze dann `defer`. Wann findet dein Skript den Absatz? Erkläre das in einem Satz.
+**Experiment:** Entfernen Sie die Skripteinbindung am Seitenende. Schreiben Sie die Einbindung für `app.js` selbst in den `head`. Laden Sie die Seite neu, lesen Sie die Konsolenmeldung und ergänzen Sie dann `defer`. Erklären Sie in einem Satz, wann das Skript jetzt auf den Absatz zugreift.
 
 </details>
 
 <details>
 <summary>Etappe 3 · Eine Route aus Daten</summary>
 
-Lege die beiden vorhandenen Städtenamen in einem mit `const` deklarierten Array ab. Hänge mit `push` ein Ziel deiner Wahl an. Leere die Liste im HTML. Erzeuge in JavaScript für jeden Namen ein `li`, setze Text und Klasse `etappe` und füge es in die Route ein.
+Legen Sie die beiden Städtenamen in einem mit `const` deklarierten Array ab. Hängen Sie mit `push` ein Ziel Ihrer Wahl an. Leeren Sie die Liste im HTML. Erzeugen Sie für jeden Namen ein `li`, setzen Sie Text und Klasse `etappe` und hängen Sie das Element an die Route an.
 
-**Probe:** Vertausche zwei Namen im Array. Nach dem Neuladen muss die Liste dieselbe Reihenfolge zeigen wie das Array. Ersetze anschließend **nur in der Browserkonsole** das gesamte Array durch ein leeres Array, indem du dem Variablennamen `[]` zuweist. Welchen Fehler meldet der Browser? Prüfe, welche Namen danach noch im Array stehen.
+**Probe:** Notieren Sie die Reihenfolge im Array und vergleichen Sie sie mit der Seite. Versuchen Sie anschließend **nur in der Browserkonsole**, der Array-Variablen ein leeres Array zuzuweisen. Wie heißt der Fehler? Welchen Inhalt hat das Array danach noch?
 
 </details>
 
 <details>
 <summary>Etappe 4 · Ein Klick auf die Route</summary>
 
-Ergänze unter der Route einen Button mit eigener ID und einen leeren Absatz. Schreibe eine benannte Funktion, die das **letzte** Kind von `route` über `children` und einen berechneten Index findet. Weise dem Absatz den Text „Letzter Halt: …“ mit dem gefundenen Namen zu.
+Ergänzen Sie unter der Route einen Button mit eigener ID und einen leeren Absatz. Schreiben Sie eine benannte Funktion, die das letzte Kind von `route` über `children` und einen berechneten Index findet. Zeigen Sie im Absatz „Letzter Halt: …“ mit dem gefundenen Namen an.
 
-Verbinde den Button über `querySelector` und `addEventListener` mit der Funktion. **Probe:** Beim Laden bleibt der Absatz leer. Erst ein Klick zeigt den letzten Halt. Hänge ein weiteres Ziel ans Array und teste erneut. Erkläre, wie du die ID im Selektor kennzeichnest und was Klammern am Funktionsnamen beim Registrieren ändern würden.
+Verbinden Sie den Button über `querySelector` und `addEventListener` mit der Funktion. **Probe:** Beim Laden soll der Absatz leer bleiben. Erst ein Klick zeigt den letzten Halt. Hängen Sie eine weitere Stadt ans Array und testen Sie erneut. Warum benötigen Sie bei `children` einen Index, bevor Sie den Text einer einzelnen Etappe lesen können? Begründen Sie die Schreibweise des ID-Selektors und erklären Sie, was Klammern am Funktionsnamen beim Registrieren ändern würden.
 
 </details>
 
 <details>
 <summary>Etappe 5 · Etappe oder Zwischenstopp?</summary>
 
-Füge nach dem Aufbau der Route innerhalb der ersten Etappe eine kleine Unterliste mit zwei Zwischenstopps ein. Gib auch ihren Einträgen die Klasse `etappe`. Ermittle mit `querySelectorAll` einmal alle Einträge dieser Klasse in der Route und einmal nur die direkten Kinder mit dieser Klasse. Sage beide Anzahlen voraus und prüfe sie mit `length`.
+Fügen Sie nach dem Aufbau der Route innerhalb der ersten Etappe eine Unterliste mit zwei Zwischenstopps ein. Geben Sie beiden Einträgen die Klasse `etappe`. Zählen Sie mit `querySelectorAll` und `length` zuerst nur die direkten Etappen der Route, dann alle Etappen einschließlich der Zwischenstopps. Sagen Sie beide Anzahlen vor dem Test voraus.
 
-Markiere mit einer `for...of`-Schleife und `classList.add` nur die beiden Zwischenstopps als `besucht`. Nutze dafür die vorhandene CSS-Regel. **Fehlersuche:** Entferne im Klassenselektor versuchsweise den Punkt. Prüfe die Trefferzahl, bevor du den Fehler wieder behebst.
+Markieren Sie mit `for...of` und `classList.add` beide Zwischenstopps als `besucht`. Die passende Regel steht in `style.css`.
+
+**Fehlersuche:** Der folgende Versuch soll den Zwischenstopps einen neuen Namen geben. In der Konsole erscheint kein Fehler, aber auch kein Name ändert sich. Prüfen Sie erst die Trefferzahl, dann die Anweisung in der Schleife. Korrigieren Sie beide Ursachen und erklären Sie, weshalb JavaScript die ursprünglichen Zeilen ausführen konnte.
+
+```js
+const stopps = document.querySelectorAll("#route li li.etappen");
+for (const stopp of stopps) {
+  stopp.textContent === "Altstadt";
+}
+```
 
 </details>
 
 <details>
 <summary>Etappe 6 · Eigene Reisenotizen</summary>
 
-Schreibe in `reise.js` eine Klasse `Reiseheft`. Der Konstruktor speichert den Namen der Stadt und legt für jedes Heft ein eigenes leeres Array für Notizen an. Die Methode `notiere(text)` soll leere Texte ablehnen und `false` zurückgeben. Einen Text mit Inhalt hängt sie an und gibt `true` zurück.
+Schreiben Sie in `app.js` eine Klasse `Reiseheft`. Der Konstruktor speichert den Stadtnamen und legt für jedes Heft ein eigenes leeres Array an. Die Methode `notiere(text)` nimmt höchstens zwei Notizen pro Heft auf. Gibt es noch Platz und ist der Text nicht leer, hängt sie ihn an und gibt `true` zurück. Andernfalls gibt sie `false` zurück.
 
-**Probe:** Lege je ein Heft für Porto und Coimbra an. Rufe die Methode am Porto-Heft erst mit „Markthalle besuchen“, dann mit einem leeren Text auf. Notiere vor jedem Aufruf die erwartete Rückgabe und die erwartete Anzahl der Notizen in beiden Heften. Prüfe anschließend in der Konsole. Woran erkennst du, zu welchem Heft `this` beim Aufruf gehört?
+**Probe:** Legen Sie je ein Heft für Porto und Coimbra an. Probieren Sie am Porto-Heft nacheinander einen leeren Text und drei verschiedene Reisetipps aus. Notieren Sie vor jedem Aufruf die erwartete Rückgabe und die Anzahl der gespeicherten Notizen in beiden Heften. Prüfen Sie Ihre Vorhersagen in der Konsole. Woran erkennen Sie, auf welches Heft sich `this` bezieht?
 
 </details>
