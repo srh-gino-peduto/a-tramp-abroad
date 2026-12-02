@@ -6,13 +6,40 @@ body {
 }
 
 main {
-  max-width: 36rem;
+  max-width: 56rem;
   margin: 3rem auto;
   padding: 0 1rem;
 }
 
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2.8rem;
+  margin: 0 0 1rem;
+}
+
+.panorama {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+}
+
+/* Die beiden Abschnitte teilen sich den verfügbaren Platz. */
+.reise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 40rem) {
+  .reise-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 section {
-  margin: 1rem 0;
+  border-radius: 0.4rem;
   padding: 1rem 1.5rem;
   border-left: 4px solid #498071;
   background: white;
