@@ -1,4 +1,4 @@
-# Mein Reiseheft
+# A Tramp Abroad
 
 Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/reiseheft/)
 
@@ -15,7 +15,7 @@ Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Ter
 
 ## Etappe 1 · Wie lange bleiben wir?
 
-In `app.js` steht Porto als Objektliteral. Ergänzen Sie die Eigenschaft `naechte` mit der Zahl 3. Schreiben Sie eine Funktion `passtZurDauer(reiseziel, eingabe)`. Die Eingabe kommt später aus einem Formular und ist deshalb Text. Geben Sie mit `return` zurück, ob die gewünschte Dauer genau zur Zahl im Objekt passt.
+In `app.js` steht Porto als Objektliteral. Ergänzen Sie die Eigenschaft `nights` mit der Zahl 3. Schreiben Sie eine Funktion `matchesDuration(destination, input)`. Die Eingabe kommt später aus einem Formular und ist deshalb Text. Geben Sie mit `return` zurück, ob die gewünschte Dauer genau zur Zahl im Objekt passt.
 
 **Probe:** Testen Sie die Eingaben `"3"` und `"30"`. Sagen Sie die Rückgaben beim strikten Vergleich zuerst ohne, dann mit Umwandlung durch `Number` voraus. Prüfen Sie Ihre Vermutungen in der Konsole.
 
@@ -31,7 +31,7 @@ Schreiben Sie eine Funktion, die aus einem Ziel den Satz „Porto liegt in Portu
 <details>
 <summary>Etappe 3 · Eine Route aus Daten</summary>
 
-Legen Sie die beiden Städtenamen in einem mit `const` deklarierten Array ab. Hängen Sie mit `push` ein Ziel Ihrer Wahl an. Leeren Sie die Liste im HTML. Erzeugen Sie für jeden Namen ein `li`, setzen Sie Text und Klasse `etappe` und hängen Sie das Element an die Route an.
+Legen Sie die beiden Städtenamen in einem mit `const` deklarierten Array ab. Hängen Sie mit `push` ein Ziel Ihrer Wahl an. Leeren Sie die Liste im HTML. Erzeugen Sie für jeden Namen ein `li`, setzen Sie Text und Klasse `stop` und hängen Sie das Element an die Route an.
 
 **Probe:** Notieren Sie die Reihenfolge im Array und vergleichen Sie sie mit der Seite. Versuchen Sie anschließend **nur in der Browserkonsole**, der Array-Variablen ein leeres Array zuzuweisen. Wie heißt der Fehler? Welchen Inhalt hat das Array danach noch?
 
@@ -49,16 +49,16 @@ Verbinden Sie den Button über `querySelector` und `addEventListener` mit der Fu
 <details>
 <summary>Etappe 5 · Etappe oder Zwischenstopp?</summary>
 
-Fügen Sie nach dem Aufbau der Route innerhalb der ersten Etappe eine Unterliste mit zwei Zwischenstopps ein. Geben Sie beiden Einträgen die Klasse `etappe`. Zählen Sie mit `querySelectorAll` und `length` zuerst nur die direkten Etappen der Route, dann alle Etappen einschließlich der Zwischenstopps. Sagen Sie beide Anzahlen vor dem Test voraus.
+Fügen Sie nach dem Aufbau der Route innerhalb der ersten Etappe eine Unterliste mit zwei Zwischenstopps ein. Geben Sie beiden Einträgen die Klasse `stop`. Zählen Sie mit `querySelectorAll` und `length` zuerst nur die direkten Etappen der Route, dann alle Etappen einschließlich der Zwischenstopps. Sagen Sie beide Anzahlen vor dem Test voraus.
 
-Markieren Sie mit `for...of` und `classList.add` beide Zwischenstopps als `besucht`. Die passende Regel steht in `style.css`.
+Markieren Sie mit `for...of` und `classList.add` beide Zwischenstopps als `visited`. Die passende Regel steht in `style.css`.
 
 **Fehlersuche:** Der folgende Versuch soll den Zwischenstopps einen neuen Namen geben. In der Konsole erscheint kein Fehler, aber auch kein Name ändert sich. Prüfen Sie erst die Trefferzahl, dann die Anweisung in der Schleife. Korrigieren Sie beide Ursachen und erklären Sie, weshalb JavaScript die ursprünglichen Zeilen ausführen konnte.
 
 ```js
-const stopps = document.querySelectorAll("#route li li.etappen");
-for (const stopp of stopps) {
-  stopp.textContent === "Altstadt";
+const stops = document.querySelectorAll("#route li li.stops");
+for (const stop of stops) {
+  stop.textContent === "Altstadt";
 }
 ```
 
@@ -67,7 +67,7 @@ for (const stopp of stopps) {
 <details>
 <summary>Etappe 6 · Eigene Reisenotizen</summary>
 
-Schreiben Sie in `app.js` eine Klasse `Reiseheft`. Der Konstruktor speichert den Stadtnamen und legt für jedes Heft ein eigenes leeres Array an. Die Methode `notiere(text)` nimmt höchstens zwei Notizen pro Heft auf. Gibt es noch Platz und ist der Text nicht leer, hängt sie ihn an und gibt `true` zurück. Andernfalls gibt sie `false` zurück.
+Schreiben Sie in `app.js` eine Klasse `TravelJournal`. Der Konstruktor speichert den Stadtnamen und legt für jedes Heft ein eigenes leeres Array an. Die Methode `addNote(text)` nimmt höchstens zwei Notizen pro Heft auf. Gibt es noch Platz und ist der Text nicht leer, hängt sie ihn an und gibt `true` zurück. Andernfalls gibt sie `false` zurück.
 
 **Probe:** Legen Sie je ein Heft für Porto und Coimbra an. Probieren Sie am Porto-Heft nacheinander einen leeren Text und drei verschiedene Reisetipps aus. Notieren Sie vor jedem Aufruf die erwartete Rückgabe und die Anzahl der gespeicherten Notizen in beiden Heften. Prüfen Sie Ihre Vorhersagen in der Konsole. Woran erkennen Sie, auf welches Heft sich `this` bezieht?
 

@@ -25,7 +25,7 @@ h1 {
 }
 
 /* Die beiden Abschnitte teilen sich den verfügbaren Platz. */
-.reise-grid {
+.travel-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
@@ -33,7 +33,7 @@ h1 {
 }
 
 @media (max-width: 40rem) {
-  .reise-grid {
+  .travel-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -47,4 +47,4 @@ section {
 
 h2 { margin: 0; }
 button { font: inherit; }
-.besucht { color: #375e53; font-weight: bold; }
+.visited { color: #375e53; font-weight: bold; }

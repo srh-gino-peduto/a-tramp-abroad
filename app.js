@@ -1,6 +1,6 @@
-const ziel = {
-  stadt: "Porto",
-  land: "Portugal"
+const destination = {
+  city: "Porto",
+  country: "Portugal"
 };
 
-console.log(ziel.stadt);
+console.log(destination.city);
