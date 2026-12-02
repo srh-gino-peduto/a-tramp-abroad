@@ -1,15 +1,15 @@
 # A Tramp Abroad
 
-Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/reiseheft/)
+Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/a-tramp-abroad/)
 
 ## Start unter Windows
 
 1. Öffnen Sie **Visual Studio Code**. Drücken Sie **Strg + Umschalt + P** und wählen Sie **Git: Klonen** (englisch **Git: Clone**).
-2. Fügen Sie diese Adresse ein und drücken Sie die Eingabetaste: `https://github.com/srh-gino-peduto/reiseheft.git`
-3. Wählen Sie einen Speicherort, zum Beispiel **Dokumente**. VS Code legt dort den Ordner **reiseheft** an. Klicken Sie anschließend auf **Öffnen**.
-4. Öffnen Sie den Ordner **reiseheft** im Windows-Datei-Explorer. Doppelklicken Sie auf **index.html**. Die Reiseseite erscheint im Browser.
+2. Fügen Sie diese Adresse ein und drücken Sie die Eingabetaste: `https://github.com/srh-gino-peduto/a-tramp-abroad.git`
+3. Wählen Sie einen Speicherort, zum Beispiel **Dokumente**. VS Code legt dort den Ordner **a-tramp-abroad** an. Klicken Sie anschließend auf **Öffnen**.
+4. Öffnen Sie den Ordner **a-tramp-abroad** im Windows-Datei-Explorer. Doppelklicken Sie auf **index.html**. Die Reiseseite erscheint im Browser.
 
-**Falls „Git: Klonen“ fehlt:** Öffnen Sie das [Repository auf GitHub](https://github.com/srh-gino-peduto/reiseheft). Wählen Sie **Code → Download ZIP**. Klicken Sie im Windows-Datei-Explorer mit der rechten Maustaste auf die ZIP-Datei und wählen Sie **Alle extrahieren**. Öffnen Sie in VS Code über **Datei → Ordner öffnen** den entpackten Ordner mit der Datei **index.html**. Doppelklicken Sie im Datei-Explorer auf diese Datei.
+**Falls „Git: Klonen“ fehlt:** Öffnen Sie das [Repository auf GitHub](https://github.com/srh-gino-peduto/a-tramp-abroad). Wählen Sie **Code → Download ZIP**. Klicken Sie im Windows-Datei-Explorer mit der rechten Maustaste auf die ZIP-Datei und wählen Sie **Alle extrahieren**. Öffnen Sie in VS Code über **Datei → Ordner öffnen** den entpackten Ordner mit der Datei **index.html**. Doppelklicken Sie im Datei-Explorer auf diese Datei.
 
 **Erste Kontrolle:** Öffnen Sie im Browser mit **F12** die Entwicklertools und wählen Sie **Konsole**. Dort steht **Porto**. Bearbeiten Sie JavaScript in `app.js` und CSS in `style.css`. Speichern Sie Änderungen mit **Strg + S** und laden Sie die Seite im Browser mit **F5** neu.
 
