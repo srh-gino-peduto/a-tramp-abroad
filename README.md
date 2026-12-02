@@ -1,6 +1,6 @@
 # A Tramp Abroad
 
-Aus zwei Etappen wird nach und nach ein kleiner Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/a-tramp-abroad/)
+In sieben Etappen bauen Sie einen kleinen Reiseplaner. Für den ersten Termin genügt **Etappe 1**. [Aktuellen Unterrichtsstand ansehen](https://srh-gino-peduto.github.io/a-tramp-abroad/)
 
 ## Start unter Windows
 
@@ -70,5 +70,16 @@ for (const stop of stops) {
 Schreiben Sie in `app.js` eine Klasse `TravelJournal`. Der Konstruktor speichert den Stadtnamen und legt für jedes Heft ein eigenes leeres Array an. Die Methode `addNote(text)` nimmt höchstens zwei Notizen pro Heft auf. Gibt es noch Platz und ist der Text nicht leer, hängt sie ihn an und gibt `true` zurück. Andernfalls gibt sie `false` zurück.
 
 **Probe:** Legen Sie je ein Heft für Porto und Coimbra an. Probieren Sie am Porto-Heft nacheinander einen leeren Text und drei verschiedene Reisetipps aus. Notieren Sie vor jedem Aufruf die erwartete Rückgabe und die Anzahl der gespeicherten Notizen in beiden Heften. Prüfen Sie Ihre Vorhersagen in der Konsole. Woran erkennen Sie, auf welches Heft sich `this` bezieht?
+
+</details>
+
+<details>
+<summary>Etappe 7 · Ein Reisetipp für Porto</summary>
+
+Ergänzen Sie unter der Route ein beschriftetes Textfeld, einen Button „Tipp merken“ und eine leere Liste. Verwenden Sie für Porto ein leeres `TravelJournal` aus Etappe 6. Legen Sie es einmal beim Laden der Seite an.
+
+Rufen Sie bei jedem Klick `addNote(text)` mit der Eingabe auf. Nur wenn die Methode `true` zurückgibt, soll der Tipp als neuer Listeneintrag erscheinen. Leeren Sie dann das Textfeld. So entscheidet das Reiseheft, welche Tipps auf die Seite kommen.
+
+**Probe:** Klicken Sie zuerst mit leerem Feld. Versuchen Sie danach nacheinander „Am Douro spazieren“, „Die Markthalle besuchen“ und „Über die Brücke laufen“. Welche Tipps erwarten Sie in der Liste? Prüfen Sie Ihre Vorhersage im Browser.
 
 </details>
